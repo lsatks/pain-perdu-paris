@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pain Perdu Paris · Belts grown from the bread Paris didn't eat</title>
+<meta name="description" content="Reversible belts made from a material grown on Paris's unsold bread. Drop 01 'Le 11e': Friday 7 May, 8 PM. 200 belts.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Courier+Prime:wght@400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --crust:#C4742F; --crust-dk:#8F4A17; --ink:#17110D; --flour:#F3EBDD; --paper:#FFFBF4; --stamp:#C0392B; --night:#14172B; --gold:#D9B26A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--flour);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1400px;margin:0 auto;padding:0 28px}
+.disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.88;letter-spacing:.5px;margin:0}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.mono{font-family:'Courier Prime',ui-monospace,monospace}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 30px;border:0;border-radius:999px;background:var(--ink);color:var(--flour);font:700 14px Archivo,sans-serif;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;cursor:pointer;border-radius:0;transition:transform .15s, box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(23,17,13,.18)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.light{background:var(--flour);color:var(--ink)}
+:focus-visible{outline:3px solid var(--crust);outline-offset:3px}
+
+/* ticker */
+.ticker{background:var(--ink);color:var(--flour);overflow:hidden;white-space:nowrap}
+.ticker .track{display:inline-block;padding:9px 0;animation:tick 38s linear infinite;font:700 13px Archivo,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.ticker span{margin:0 22px}.ticker b{color:var(--crust)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker .track{animation:none}}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(243,235,221,.94);backdrop-filter:blur(8px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:58px;height:42px;object-fit:contain}
+.brand span{font-family:Anton,sans-serif;font-size:24px;letter-spacing:1px;text-transform:uppercase}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:600;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+nav a{text-decoration:none}nav a:hover{color:var(--crust-dk)}
+.cart{font-weight:700;font-size:14px;letter-spacing:1px;text-transform:uppercase;background:var(--ink);color:var(--flour)!important;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;color:var(--ink);font-family:Archivo,sans-serif}
+@media (max-width:860px){nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:#F3E8DA}
+.hero .big{font-size:clamp(60px,18.5vw,300px);padding-top:34px;white-space:nowrap;color:var(--ink)}
+.hero .big .o{color:var(--crust)}
+.hero .stage{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:end;gap:28px;margin-top:-7vw}
+.hero .shot{grid-column:2}
+.hero .shot img{width:100%;height:auto;position:relative}
+.hero .left{padding-bottom:56px}
+.hero .left p{font-size:20px;line-height:1.5;max-width:340px;margin:0 0 24px}
+.hero .right{padding-bottom:56px;justify-self:end;text-align:right}
+.hero .right .serif{font-size:clamp(30px,3vw,44px);line-height:1.05;margin:0}
+@media (max-width:900px){.hero .stage{grid-template-columns:1fr;margin-top:-4vw}.sticker{width:96px;height:96px;font-size:10px;top:130px!important;right:5%!important}.sticker strong{font-size:30px}.brand span{display:none}.hero .shot{grid-column:1;order:-1}.hero .right{justify-self:start;text-align:left}}
+
+/* sticker */
+.sticker{position:absolute;z-index:3;width:150px;height:150px;border-radius:50%;background:var(--stamp);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);font:700 14px/1.15 Archivo,sans-serif;letter-spacing:1px;text-transform:uppercase;box-shadow:0 10px 24px rgba(120,20,10,.3)}
+.sticker strong{display:block;font-family:Anton,sans-serif;font-size:44px;font-weight:400;letter-spacing:0;line-height:1}
+
+/* statement */
+.statement{background:var(--night);color:var(--flour);padding:120px 0 0;overflow:hidden}
+.statement h2{font-size:clamp(46px,9vw,150px)}
+.statement h2 em{font-family:'Instrument Serif',serif;font-style:italic;text-transform:none;color:var(--gold);letter-spacing:-1px}
+.statement .row{display:grid;grid-template-columns:1.1fr .9fr 1fr;gap:24px;margin-top:72px;align-items:end}
+.statement figure{margin:0}
+.statement figcaption{font-family:'Courier Prime',monospace;font-size:14px;color:#B9B2C7;margin-top:10px}
+.statement .copy{font-size:20px;line-height:1.6;color:#DCD4C4;padding-bottom:28px}
+.statement .copy strong{color:var(--flour)}
+.statement .n{font-family:Anton,sans-serif;white-space:nowrap;font-size:clamp(64px,6.4vw,104px);line-height:.9;color:var(--crust)}
+@media (max-width:900px){.statement .row{grid-template-columns:1fr 1fr}.statement .copy{grid-column:1/-1}}
+.strip{margin-top:100px;background:var(--crust);color:var(--ink);overflow:hidden;white-space:nowrap}
+.strip .track{display:inline-block;animation:tick 30s linear infinite;font-family:Anton,sans-serif;font-size:44px;text-transform:uppercase;padding:14px 0}
+.strip span{margin:0 26px}
+
+/* clock story */
+.clock{padding:120px 0;background:var(--flour)}
+.clock .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
+.clock h2{font-size:clamp(56px,7vw,110px)}
+.clock .head p{max-width:420px;margin:0;font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(240px,1fr));gap:20px;margin-top:56px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
+.step{scroll-snap-align:start;background:var(--paper);display:flex;flex-direction:column;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(80,50,20,.08)}
+.step .t{font-family:'Courier Prime',monospace;font-weight:700;font-size:15px;padding:12px 16px;display:flex;justify-content:space-between}
+.step img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.step .ph{aspect-ratio:4/5;background:var(--crust);display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}
+.step .ph b{font-family:Anton,sans-serif;font-weight:400;font-size:64px;line-height:.95;text-transform:uppercase;color:var(--ink)}
+.step h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:30px;margin:16px 16px 6px;line-height:1}
+.step p{margin:0 16px 18px;font-size:15px;line-height:1.55}
+
+/* flip */
+.flip{background:var(--ink);color:var(--flour);padding:110px 0;overflow:hidden}
+.flip .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.flip .words{font-size:clamp(90px,13vw,210px)}
+.flip .words .tan{color:var(--crust)}
+.flip .words .blk{-webkit-text-stroke:2px var(--flour);color:transparent}
+.flip p{font-size:20px;max-width:440px;color:#D8CFC0}
+.flip .pics{position:relative;height:620px}
+.flip .pics img{position:absolute;object-fit:cover;border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.flip .pics .a{width:58%;height:78%;left:0;top:0;transform:rotate(-3deg)}
+.flip .pics .b{width:52%;height:62%;right:0;bottom:0;transform:rotate(4deg)}
+@media (max-width:900px){.flip .grid{grid-template-columns:1fr}.flip .pics{height:460px}}
+
+/* shop */
+.shop{padding:120px 0;background:var(--paper)}
+.shop h2{font-size:clamp(56px,7vw,110px)}
+.cards{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px;margin-top:48px}
+.card{background:var(--flour);position:relative;display:flex;flex-direction:column;border-radius:20px;overflow:hidden}
+.card .img{position:relative;background:#F3E8DA}
+.card .img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card.small .img img{aspect-ratio:1/1;filter:grayscale(1) contrast(.9);opacity:.55}
+.badge{position:absolute;top:14px;left:14px;background:var(--stamp);color:#fff;font:700 12px Archivo,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.badge.dark{background:var(--ink)}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card .name{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.card .name h3{font-family:Anton,sans-serif;font-weight:400;font-size:34px;text-transform:uppercase;margin:0;line-height:1}
+.card .price{font-weight:700;font-size:22px}
+.card .price small{display:block;font-weight:500;font-size:13px;color:var(--crust-dk);text-align:right}
+.opts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sw{width:38px;height:38px;border-radius:50%;border:3px solid var(--flour);box-shadow:0 0 0 2px #BCAE98;cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 2px var(--ink)}
+.sz{min-width:56px;height:42px;border:0;border-radius:999px;background:#E6DAC6;font:600 14px Archivo,sans-serif;cursor:pointer;color:var(--ink)}
+.sz[aria-pressed="true"]{background:var(--ink);color:var(--flour)}
+.lbl{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin:0}
+.wl{display:flex;gap:8px;flex-wrap:wrap}
+.wl input{flex:1 1 200px;min-width:0;height:54px;border:0;border-radius:999px;padding:0 20px;font:16px Archivo,sans-serif;background:#fff;box-shadow:inset 0 0 0 1px #D9CBB5}
+.wl .btn{flex:0 0 auto}
+.done{background:var(--ink);color:var(--flour);padding:16px 20px;font-size:16px;border-radius:16px}
+.fine{font-size:13px;color:#5B4C3F;margin:0}
+@media (max-width:1000px){.cards{grid-template-columns:1fr 1fr}.cards .card:first-child{grid-column:1/-1}}
+@media (max-width:600px){.cards{grid-template-columns:1fr}}
+
+/* receipt */
+.receipt-sec{padding:120px 0;background:var(--crust);overflow:hidden}
+.receipt-sec .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.receipt-sec h2{font-size:clamp(56px,7vw,110px)}
+.receipt-sec p{font-size:19px;max-width:460px}
+.receipt{background:#FFFDF7;color:#222;font-family:'Courier Prime',monospace;font-size:15px;padding:34px 30px 40px;max-width:420px;justify-self:center;transform:rotate(2deg);filter:drop-shadow(0 18px 30px rgba(60,25,5,.35));position:relative;
+ -webkit-mask:radial-gradient(circle 7px at 50% 100%,transparent 98%,#000) bottom/16px 100% repeat-x;mask:radial-gradient(circle 7px at 50% 100%,transparent 98%,#000) 50% 100%/16px 14px repeat-x, linear-gradient(#000,#000) top/100% calc(100% - 13px) no-repeat}
+.receipt .c{text-align:center}
+.receipt .r{display:flex;justify-content:space-between;gap:16px}
+.receipt hr{border:0;border-top:2px dashed #999;margin:14px 0}
+.receipt .tot{font-weight:700;font-size:18px}
+@media (max-width:900px){.receipt-sec .grid{grid-template-columns:1fr}}
+
+/* gaston */
+.gaston{background:var(--night);color:var(--flour);padding:120px 0}
+.gaston .top{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.gaston h2{font-size:clamp(60px,8vw,130px)}
+.gaston h2 em{font-family:'Instrument Serif',serif;font-style:italic;text-transform:none;color:var(--gold)}
+.bubble{background:var(--flour);color:var(--ink);padding:22px 26px;border-radius:26px;font-size:22px;line-height:1.35;position:relative;max-width:440px;font-family:'Instrument Serif',serif}
+.bubble:after{content:"";position:absolute;left:44px;bottom:-18px;border:18px solid transparent;border-top-color:var(--flour);border-bottom:0}
+.eps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
+.ep{background:#1F2340;border-radius:18px;overflow:hidden}
+.ep img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.ep div{padding:18px 20px 22px}
+.ep .d{font-family:'Courier Prime',monospace;color:var(--gold);font-size:14px}
+.ep h3{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;font-size:30px;margin:6px 0 4px;line-height:1.1}
+.ep p{margin:0;font-size:15px;color:#C4BFD4}
+@media (max-width:900px){.gaston .top,.eps{grid-template-columns:1fr}}
+
+/* trace */
+.trace{padding:120px 0;background:var(--flour)}
+.trace .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.trace h2{font-size:clamp(56px,7vw,110px)}
+.stamp{width:min(420px,90%);aspect-ratio:1/1;justify-self:center;color:var(--stamp);transform:rotate(-8deg);opacity:.92}
+.trace .res{margin-top:22px;background:var(--paper);padding:22px;border-radius:18px;box-shadow:0 6px 24px rgba(80,50,20,.08)}
+.trace .res .k{font-family:'Courier Prime',monospace;font-size:14px;color:#6A5A4C}
+.trace .res .v{font-family:Anton,sans-serif;font-size:34px;text-transform:uppercase;line-height:1.05;margin:4px 0 8px}
+@media (max-width:900px){.trace .grid{grid-template-columns:1fr}}
+
+/* bakeries */
+.bakery{background:#0F2A22;color:#F1E6CF;padding:0}
+.sign{border-bottom:2px solid var(--gold);text-align:center;padding:36px 20px}
+.sign .disp{color:var(--gold);font-size:clamp(40px,6vw,88px);letter-spacing:6px}
+.sign small{display:block;font-family:'Instrument Serif',serif;font-style:italic;font-size:26px;color:#E9D9B6;margin-top:6px}
+.bakery .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0}
+.bakery .cell{padding:44px 34px;border-right:1px solid rgba(217,178,106,.35)}
+.bakery .cell:last-child{border-right:0}
+.bakery .cell h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;margin:0 0 10px;color:var(--gold)}
+.bakery .cell p{margin:0;font-size:16px;color:#D6CCB5}
+.bakery .cta{border-top:1px solid rgba(217,178,106,.35);padding:40px 34px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.bakery .cta p{margin:0;font-size:20px;max-width:620px}
+@media (max-width:900px){.bakery .grid{grid-template-columns:1fr}.bakery .cell{border-right:0;border-bottom:1px solid rgba(217,178,106,.35)}}
+
+/* faq */
+.faq{padding:110px 0;background:var(--paper)}
+.faq h2{font-size:clamp(56px,7vw,110px)}
+.faq .list{margin-top:40px;border-top:1px solid #DCCDB6}
+.faq details{border-bottom:1px solid #DCCDB6}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-family:Anton,sans-serif;font-size:clamp(24px,2.4vw,34px);text-transform:uppercase;line-height:1.1}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary span{font-family:Archivo,sans-serif;font-size:30px;transition:transform .2s}
+.faq details[open] summary span{transform:rotate(45deg)}
+.faq details p{margin:0 0 24px;max-width:780px;font-size:18px}
+
+/* footer */
+footer{background:var(--ink);color:var(--flour);padding:80px 0 30px;overflow:hidden}
+footer .bye{font-size:clamp(100px,20vw,320px);color:var(--crust);white-space:nowrap}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;margin-top:40px}
+footer h4{font:700 12px Archivo,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--crust);margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0;line-height:2}
+footer a{text-decoration:none}footer a:hover{color:var(--crust)}
+footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font-size:13px;color:#A4968A;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+@media (max-width:800px){footer .cols{grid-template-columns:1fr 1fr}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+
+<div class="ticker" aria-label="Drop 01 Le 11e, Friday 7 May at 8 PM, 200 belts">
+<div class="track" aria-hidden="true">
+<span>Drop 01 <b>·</b> Le 11e</span><span>Vendredi 7 mai <b>·</b> 20h00</span><span>200 belts only</span><span><b>€95</b> on the waitlist</span><span>Free cargo-bike delivery in Paris</span><span>When the bread runs out, it's sold out</span>
+<span>Drop 01 <b>·</b> Le 11e</span><span>Vendredi 7 mai <b>·</b> 20h00</span><span>200 belts only</span><span><b>€95</b> on the waitlist</span><span>Free cargo-bike delivery in Paris</span><span>When the bread runs out, it's sold out</span>
+</div>
+</div>
+
+<header>
+<div class="wrap">
+<a class="brand" href="#top"><img src="images/logo.png" alt=""><span>Pain Perdu</span></a>
+<nav aria-label="Main"><ul>
+<li><a href="#shop">Shop</a></li>
+<li><a href="#story">From 20:00</a></li>
+<li><a href="#gaston">Gaston</a></li>
+<li><a href="#bakeries">Bakeries</a></li>
+<li><a href="#trace">Trace your belt</a></li>
+</ul></nav>
+<button class="cart" type="button" aria-label="Basket, 0 items">Panier (0)</button>
+</div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+<div class="wrap">
+<h1 class="disp big">Pain P<span class="o">e</span>rdu</h1>
+<div class="stage">
+<div class="left">
+<p>Belts grown from the bread Paris didn't eat. Tan on one side, black on the other, and stamped inside with the bakery your bread came from.</p>
+<a class="btn" href="#shop">Join the waitlist →</a>
+</div>
+<div class="shot"><img src="images/hero-cut.png" alt="The reversible belt, tan and black, coiled beside a torn baguette"></div>
+<div class="right"><p class="serif">The art of<br><em>second chances.</em></p></div>
+</div>
+</div>
+<div class="sticker" style="right:5%;top:42%"><div>Waitlist<strong>€95</strong>instead of €110</div></div>
+</section>
+
+<section class="statement" id="story">
+<div class="wrap">
+<h2 class="disp">Every night at 8,<br>Paris throws away<br><em>its bread.</em></h2>
+<div class="row">
+<figure><img src="images/bag.jpg" alt="A baker bagging baguettes at night" style="aspect-ratio:4/5;object-fit:cover;width:100%"><figcaption>20:00 · the last customer leaves</figcaption></figure>
+<figure><img src="images/waste.jpg" alt="A street bin overflowing with unsold bread" style="aspect-ratio:3/4;object-fit:cover;width:100%"><figcaption>20:14 · the rest goes here</figcaption></figure>
+<div class="copy">
+<div class="n">150 000 t</div>
+<p>of bread are thrown away in France every year. That's <strong>nine baguettes for every one of us</strong>.</p>
+<p>Meanwhile, most "vegan leather" is plastic. <strong>89% of it</strong>, in fact.</p>
+<p>We thought those two problems should meet.</p>
+</div>
+</div>
+</div>
+<div class="strip" aria-hidden="true"><div class="track">
+<span>Paris throws away bread</span><span>✦</span><span>Fashion throws away plastic</span><span>✦</span><span>We fix both</span><span>✦</span>
+<span>Paris throws away bread</span><span>✦</span><span>Fashion throws away plastic</span><span>✦</span><span>We fix both</span><span>✦</span>
+</div></div>
+</section>
+
+<section class="clock">
+<div class="wrap">
+<div class="head">
+<h2 class="disp">From 20:00<br>to your waist</h2>
+<p>How a baguette nobody wanted becomes a belt you'll keep. Scroll along →</p>
+</div>
+<div class="steps" tabindex="0" aria-label="From bakery to belt, five steps">
+<article class="step"><div class="t"><span>20:00</span><span>01</span></div><img src="images/night2.jpg" alt="A Paris bakery window at closing time"><h3>The shutter comes down</h3><p>The bakery closes. Food banks and Too Good To Go take their share first. Feeding people comes before fashion.</p></article>
+<article class="step"><div class="t"><span>20:30</span><span>02</span></div><img src="images/bread.jpg" alt="Close-up of a crusty loaf"><h3>We pick up the rest</h3><p>Plain bread only, collected by cargo bike, then dried and crushed into crumbs here in Paris.</p></article>
+<article class="step"><div class="t"><span>+ 2 days</span><span>03</span></div><div class="ph"><b>Bread in.<br>Leather out.</b></div><h3>It grows</h3><p>A fungus, Rhizopus delemar, feeds on the crumbs and grows into soft fibres. A process from University of Borås research.</p></article>
+<article class="step"><div class="t"><span>+ 3 weeks</span><span>04</span></div><img src="images/belt.jpg" alt="The finished belt held by its buckle" style="object-position:50% 15%"><h3>Stitched in Paris</h3><p>Pressed, vegetable-tanned, then cut and stitched in small batches. Every batch is flex- and rub-tested.</p></article>
+<article class="step"><div class="t"><span>7 May · 20:00</span><span>05</span></div><img src="images/unbox.jpg" alt="The belt in its kraft box"><h3>It's yours</h3><p>Kraft box, no plastic, and a card telling you which bakery your belt came from. 2 to 4 baguettes, saved.</p></article>
+</div>
+</div>
+</section>
+
+<section class="flip">
+<div class="wrap grid">
+<div>
+<h2 class="disp words"><span class="tan">Tan</span><br>by day.<br><span class="blk">Black</span><br>by night.</h2>
+<p>Turn the brass buckle and the belt flips. One belt for your work trousers and your weekend jeans, so you only ever need one.</p>
+</div>
+<div class="pics">
+<img class="a" src="images/belt.jpg" alt="The belt showing its tan and black sides" style="object-position:50% 10%">
+<img class="b" src="images/flip.jpg" alt="A hand flipping the belt from tan to black">
+</div>
+</div>
+</section>
+
+<section class="shop" id="shop">
+<div class="wrap">
+<h2 class="disp">The drop</h2>
+<div class="cards">
+<article class="card">
+<div class="img"><img id="mainImg" src="images/hero.jpg" alt="La Réversible belt"><span class="badge">Drop 01 · 200 only</span></div>
+<div class="body">
+<div class="name"><h3>La Réversible</h3><div class="price">€110<small>€95 waitlist</small></div></div>
+<p class="lbl">Colour: <span id="sideName">Tan / Black</span></p>
+<div class="opts">
+<button class="sw" type="button" aria-pressed="true" aria-label="Tan and black" style="background:linear-gradient(135deg,#A8612B 50%,#1F1A17 50%)" onclick="setImg('hero.jpg',this)"></button>
+<button class="sw" type="button" aria-pressed="false" aria-label="See the flip" style="background:#A8612B" onclick="setImg('flip.jpg',this)"></button>
+<button class="sw" type="button" aria-pressed="false" aria-label="See it in the box" style="background:#D6C2A0" onclick="setImg('unbox.jpg',this)"></button>
+</div>
+<p class="lbl">Waist size</p>
+<div class="opts" id="sizes">
+<button class="sz" type="button" aria-pressed="false">85</button><button class="sz" type="button" aria-pressed="false">90</button><button class="sz" type="button" aria-pressed="true">95</button><button class="sz" type="button" aria-pressed="false">100</button><button class="sz" type="button" aria-pressed="false">105</button>
+</div>
+<form class="wl" id="wlForm" onsubmit="event.preventDefault();this.hidden=true;document.getElementById('wlDone').hidden=false;">
+<label class="vh" for="em">Email</label>
+<input id="em" type="email" required placeholder="your@email.fr">
+<button class="btn" type="submit">Hold my belt</button>
+</form>
+<div class="done" id="wlDone" hidden>Merci ✦ Your <span id="szDone">95 cm</span> belt is held at €95. See you on 7 May at 20:00.</div>
+<p class="fine">Opens in <strong id="days">158</strong> days. Waitlist gets 24 h early access. 14-day returns, one free size exchange.</p>
+</div>
+</article>
+<article class="card small">
+<div class="img"><img src="images/unbox.jpg" alt=""><span class="badge dark">Coming 2028</span></div>
+<div class="body"><div class="name"><h3>Le Porte-cartes</h3><div class="price">Soon</div></div><p class="fine">A card holder in the same bread-grown material. Once the belt has proven itself.</p></div>
+</article>
+<article class="card small">
+<div class="img"><img src="images/flip.jpg" alt=""><span class="badge dark">Coming 2028</span></div>
+<div class="body"><div class="name"><h3>Le Porte-clés</h3><div class="price">Soon</div></div><p class="fine">A keyring, made with our offcuts. Nothing gets wasted twice.</p></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="receipt-sec">
+<div class="wrap grid">
+<div>
+<h2 class="disp">No sales.<br>No secrets.</h2>
+<p>Here's exactly where your €110 goes. Our material is new and still made in small batches, so it's the biggest line. We'd rather earn a thin margin than sell a belt nobody can afford.</p>
+<p>And yes, there's a real receipt in every box.</p>
+</div>
+<div class="receipt" aria-label="Price breakdown receipt">
+<div class="c"><strong>PAIN PERDU PARIS</strong><br>La Réversible · Drop 01<br>Ticket n° 0042</div>
+<hr>
+<div class="r"><span>Bread-grown material</span><span>29,48</span></div>
+<div class="r"><span>Paris workshop (1 h)</span><span>20,00</span></div>
+<div class="r"><span>Brass buckle</span><span>4,00</span></div>
+<div class="r"><span>Thread, glue, stamp</span><span>2,00</span></div>
+<div class="r"><span>Kraft box + card</span><span>3,00</span></div>
+<div class="r"><span>Cargo-bike pickup</span><span>1,00</span></div>
+<div class="r"><span>Shipping</span><span>7,59</span></div>
+<div class="r"><span>Payment fees</span><span>1,90</span></div>
+<div class="r"><span>TVA 20%</span><span>18,33</span></div>
+<div class="r"><span>Our margin</span><span>22,70</span></div>
+<hr>
+<div class="r tot"><span>TOTAL</span><span>110,00 €</span></div>
+<div class="r"><span>Bread saved</span><span>2-4 baguettes</span></div>
+<hr>
+<div class="c">MERCI · À DEMAIN<br>20:00</div>
+</div>
+</div>
+</section>
+
+<section class="gaston" id="gaston">
+<div class="wrap">
+<div class="top">
+<div>
+<h2 class="disp">Meet<br><em>Gaston.</em></h2>
+</div>
+<div>
+<div class="bubble">"Every night at 8, everybody goes home with a baguette. Everybody except me. So I made other plans."</div>
+<p style="margin:40px 0 0;font-size:18px;color:#C4BFD4">Gaston is our virtual baguette and the star of <em>8 PM with Gaston</em>. New episode every Friday at 20:00 on Instagram and TikTok. Post your flip with <strong style="color:var(--gold)">#FlipItAt8</strong>.</p>
+</div>
+</div>
+<div class="eps">
+<article class="ep"><img src="images/gaston1.jpg" alt="Gaston the baguette, looking hopeful"><div><span class="d">EP.01 · Fri 26 March · 20:00</span><h3>"Everybody except me."</h3><p>The only baguette nobody takes home.</p></div></article>
+<article class="ep"><img src="images/gaston-belt.jpg" alt="Gaston sitting on the finished belt"><div><span class="d">EP.02 · Fri 2 April · 20:00</span><h3>"Flip it."</h3><p>Tan by day, black by night. Your turn: #FlipItAt8.</p></div></article>
+<article class="ep"><img src="images/gaston2.jpg" alt="Gaston holding a map of Paris"><div><span class="d">EP.03 · Fri 16 April · 20:00</span><h3>"A postcard from the belt."</h3><p>Comment your arrondissement. The winner names Drop 02.</p></div></article>
+</div>
+<p style="margin:24px 0 0;font-size:13px;color:#8F89A6">Gaston is a virtual character. Creator partnerships are labelled "publicité".</p>
+</div>
+</section>
+
+<section class="trace" id="trace">
+<div class="wrap grid">
+<div>
+<h2 class="disp">Every belt has a Paris address</h2>
+<p style="font-size:19px;max-width:480px">Look inside your belt. There's a stamp with a code. Type it here and meet the bakery your bread came from.</p>
+<form class="wl" onsubmit="event.preventDefault();document.getElementById('code').textContent=(document.getElementById('cd').value||'PP-11-0042').toUpperCase();document.getElementById('res').hidden=false;">
+<label class="vh" for="cd">Belt code</label>
+<input id="cd" type="text" placeholder="PP-11-0042">
+<button class="btn" type="submit">Trace it</button>
+</form>
+<div class="res" id="res" hidden>
+<div class="k">BELT <span id="code">PP-11-0042</span> · DROP 01</div>
+<div class="v">A partner bakery, Oberkampf · Paris 11e</div>
+<div class="k">Collected at 20:00 by cargo bike · 2-4 baguettes · batch tested ✓</div>
+</div>
+</div>
+<svg class="stamp" viewBox="0 0 400 400" role="img" aria-label="Rubber stamp reading Pain Perdu, Boulangerie Paris 11e, 20:00">
+<defs><path id="circ" d="M200,200 m-150,0 a150,150 0 1,1 300,0 a150,150 0 1,1 -300,0"></path></defs>
+<circle cx="200" cy="200" r="190" fill="none" stroke="currentColor" stroke-width="8"></circle>
+<circle cx="200" cy="200" r="118" fill="none" stroke="currentColor" stroke-width="4"></circle>
+<text font-family="Anton, sans-serif" font-size="34" letter-spacing="6" fill="currentColor"><textPath href="#circ">PAIN PERDU · BOULANGERIE · PARIS 11E ·</textPath></text>
+<text x="200" y="185" text-anchor="middle" font-family="Anton, sans-serif" font-size="78" fill="currentColor">20:00</text>
+<text x="200" y="232" text-anchor="middle" font-family="Courier Prime, monospace" font-size="22" font-weight="700" fill="currentColor">LE 11E · DROP 01</text>
+<text x="200" y="262" text-anchor="middle" font-family="Courier Prime, monospace" font-size="18" fill="currentColor">N° 0042</text>
+</svg>
+</div>
+</section>
+
+<section class="bakery" id="bakeries">
+<div class="sign">
+<h2 class="disp">Boulangers de Paris</h2>
+<small>your unsold bread deserves a second chance</small>
+</div>
+<div class="wrap" style="padding:0">
+<div class="grid">
+<div class="cell"><h3>We come at 20:00</h3><p>Free pickup by cargo bike at closing. Since 2024 you have to sort food waste anyway, so we take some of that job off your hands.</p></div>
+<div class="cell"><h3>Your name inside</h3><p>Every belt carries your bakery's name, and a QR card sits on your counter during each drop. Customers come looking for you.</p></div>
+<div class="cell"><h3>Kilos, on paper</h3><p>Every quarter, a certificate with the kilos of bread you saved. Ready for your CSR report, or your Instagram.</p></div>
+</div>
+<div class="cta">
+<p>Plain bread only: baguette, tradition, pain de campagne. No viennoiseries, nothing seeded or filled.</p>
+<a class="btn light" href="mailto:boulangers@painperdu.paris">Become a partner bakery</a>
+</div>
+</div>
+</section>
+
+<section class="faq">
+<div class="wrap">
+<h2 class="disp">Questions we get a lot</h2>
+<div class="list">
+<details><summary>Is it really made from bread?<span aria-hidden="true">+</span></summary><p>Yes. Dried bread crumbs feed a fungus that grows into fibres, which are pressed into sheets and tanned. The process comes from research at the University of Borås in Sweden. It's still being developed, and we'll be open about every step.</p></details>
+<details><summary>Will it smell like bread?<span aria-hidden="true">+</span></summary><p>Sadly not. Once grown and tanned, the material is just a material. You'll have to buy the croissant separately.</p></details>
+<details><summary>Is it plastic-free?<span aria-hidden="true">+</span></summary><p>That's the whole point, and the material we use is designed without plastic. We only make a claim once the lab has proven it, which is also what EU rules now require. You won't see "100% plant-based" here until we can show you the test.</p></details>
+<details><summary>Will it last?<span aria-hidden="true">+</span></summary><p>Every batch goes through a flex test (ISO 5402-1) and a colour-rub test (ISO 11640) before we sell it. A batch that fails never leaves the workshop. And the buckle can be replaced, so the belt can be repaired rather than thrown away.</p></details>
+<details><summary>Why €110?<span aria-hidden="true">+</span></summary><p>It's two belts in one, so €55 per look. Quality French belts sit between €90 and €125. Our receipt above shows where every euro goes. Join the waitlist and it's €95.</p></details>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<div class="disp bye">À demain.</div>
+<div class="cols">
+<div><p style="margin:0;font-family:'Instrument Serif',serif;font-size:30px;line-height:1.15">The art of second chances.</p><p style="color:#A4968A;font-size:15px">Belts grown from the bread Paris didn't eat. Made in Paris.</p></div>
+<div><h4>Shop</h4><ul><li><a href="#shop">La Réversible</a></li><li><a href="#trace">Trace your belt</a></li><li><a href="#shop">Delivery &amp; returns</a></li></ul></div>
+<div><h4>Brand</h4><ul><li><a href="#story">Our story</a></li><li><a href="#bakeries">For bakeries</a></li><li><a href="#gaston">Gaston</a></li></ul></div>
+<div><h4>Follow</h4><ul><li><a href="#gaston">Instagram</a></li><li><a href="#gaston">TikTok</a></li><li><a href="#gaston">TikTok Shop</a></li></ul></div>
+</div>
+<div class="legal"><span>© 2027 Pain Perdu Paris</span><span>Student concept · EM Normandie DNVB project 2026–2027. Material still in research; bakeries and creators shown are proposals.</span></div>
+</div>
+</footer>
+
+<script>
+(function(){
+  var d=Math.max(0,Math.ceil((new Date('2027-05-07T20:00:00+02:00')-Date.now())/86400000));
+  document.getElementById('days').textContent=d;
+  document.querySelectorAll('#sizes .sz').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('#sizes .sz').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      document.getElementById('szDone').textContent=b.textContent+' cm';
+    });
+  });
+})();
+function setImg(f,btn){
+  document.getElementById('mainImg').src='images/'+f;
+  btn.parentNode.querySelectorAll('.sw').forEach(function(x){x.setAttribute('aria-pressed','false')});
+  btn.setAttribute('aria-pressed','true');
+}
+</script>
+</body>
+</html>
