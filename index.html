@@ -57,11 +57,12 @@ nav a{text-decoration:none}nav a:hover{color:var(--crust-dk)}
 .hero .left p{font-size:20px;line-height:1.5;max-width:340px;margin:0 0 24px}
 .hero .right{padding-bottom:56px;justify-self:end;text-align:right}
 .hero .right .serif{font-size:clamp(30px,3vw,44px);line-height:1.05;margin:0}
-@media (max-width:900px){.hero .stage{grid-template-columns:1fr;margin-top:-4vw}.sticker{width:96px;height:96px;font-size:10px;top:130px!important;right:5%!important}.sticker strong{font-size:30px}.brand span{display:none}.hero .shot{grid-column:1;order:-1}.hero .right{justify-self:start;text-align:left}}
+@media (max-width:900px){.hero .stage{grid-template-columns:1fr;margin-top:-4vw}.sticker{width:96px;height:96px;font-size:8px;letter-spacing:.3px;top:130px!important;right:5%!important}.sticker>div{max-width:66px}.sticker strong{font-size:26px}.brand span{display:none}.hero .shot{grid-column:1;order:-1}.hero .right{justify-self:start;text-align:left}}
 
 /* sticker */
-.sticker{position:absolute;z-index:3;width:150px;height:150px;border-radius:50%;background:var(--stamp);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);font:700 14px/1.15 Archivo,sans-serif;letter-spacing:1px;text-transform:uppercase;box-shadow:0 10px 24px rgba(120,20,10,.3)}
-.sticker strong{display:block;font-family:Anton,sans-serif;font-size:44px;font-weight:400;letter-spacing:0;line-height:1}
+.sticker{position:absolute;z-index:3;width:150px;height:150px;border-radius:50%;background:var(--stamp);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);font:700 11px/1.2 Archivo,sans-serif;letter-spacing:.6px;text-transform:uppercase;box-shadow:0 10px 24px rgba(120,20,10,.3)}
+.sticker>div{max-width:104px}
+.sticker strong{display:block;font-family:Anton,sans-serif;font-size:38px;font-weight:400;letter-spacing:0;line-height:1}
 
 /* statement */
 .statement{background:var(--night);color:var(--flour);padding:120px 0 0;overflow:hidden}
