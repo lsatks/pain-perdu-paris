@@ -72,6 +72,8 @@ nav a{text-decoration:none}nav a:hover{color:var(--crust-dk)}
 .statement figcaption{font-family:'Courier Prime',monospace;font-size:14px;color:#B9B2C7;margin-top:10px}
 .statement .copy{font-size:20px;line-height:1.6;color:#DCD4C4;padding-bottom:28px}
 .statement .copy strong{color:var(--flour)}
+.statement .copy .src{font-size:13px;line-height:1.5;color:#9F99B5}
+.statement .copy .src a{color:#B9B2C7}
 .statement .n{font-family:Anton,sans-serif;white-space:nowrap;font-size:clamp(64px,6.4vw,104px);line-height:.9;color:var(--crust)}
 @media (max-width:900px){.statement .row{grid-template-columns:1fr 1fr}.statement .copy{grid-column:1/-1}}
 .strip{margin-top:100px;background:var(--crust);color:var(--ink);overflow:hidden;white-space:nowrap}
@@ -266,8 +268,9 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 <div class="copy">
 <div class="n">150 000 t</div>
 <p>of bread are thrown away in France every year, about 10% of production. That's <strong>nine baguettes for every one of us</strong>. A bakery bins roughly 450 kg a year, more than food banks can absorb.</p>
-<p>Meanwhile, most "vegan leather" is plastic. <strong>89% of 2025 revenue</strong> was synthetic (PU, PVC).</p>
+<p>Meanwhile, most "vegan leather" is plastic. <strong>89% of vegan-leather revenue in 2025</strong> was synthetic (PU, PVC).</p>
 <p>Since the 2020 anti-waste law, bakeries can't just bin unsold food. They need solutions. We thought these two problems should meet.</p>
+<p class="src">Sources: <a href="https://www.toogoodtogo.com/fr/press/ademe-toogoodtogo">Too Good To Go (150,000 t a year)</a>; <a href="https://microcosmos.rennes.hub.inrae.fr/Media/Files/nos-productions/posters/recyclage-des-surplus-de-pains">ADEME / INRAE study of 19 bakeries (about 450 kg each)</a>; <a href="https://www.grandviewresearch.com/press-release/global-vegan-leather-market">Grand View Research, 2025 (synthetic = 89.4% of vegan-leather revenue)</a>; <a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041553759">AGEC anti-waste law, 10 Feb 2020</a>.</p>
 </div>
 </div>
 </div>
@@ -287,7 +290,7 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 <article class="step"><div class="t"><span>20:00</span><span>01</span></div><img src="images/night2.jpg" alt="A Paris bakery window at closing time"><h3>The shutter comes down</h3><p>The bakery closes. Food banks and Too Good To Go take their share first. Feeding people comes before fashion.</p></article>
 <article class="step"><div class="t"><span>After closing</span><span>02</span></div><img src="images/bread.jpg" alt="Close-up of a crusty loaf"><h3>We pick up the rest</h3><p>Plain unsold bread from partner bakeries, collected by cargo bike, then dried in Paris and ground into crumbs.</p></article>
 <article class="step"><div class="t"><span>A couple of days</span><span>03</span></div><div class="ph"><b>Bread in.<br>Leather out.</b></div><h3>It grows</h3><p>A fungus, Rhizopus delemar, feeds on the crumbs in water and builds natural fibres. Grown in Borås, Sweden, and pressed into sheets with Karlstad University. We buy the material.</p></article>
-<article class="step"><div class="t"><span>Paris workshop</span><span>04</span></div><img src="images/belt.jpg" alt="The finished belt held by its buckle" style="object-position:50% 15%"><h3>Tanned, then stitched</h3><p>Vegetable-tanned with chestnut-wood tannin, like traditional leather. Cut, glued and stitched in small batches, and tested on every batch.</p></article>
+<article class="step"><div class="t"><span>Paris workshop</span><span>04</span></div><img src="images/belt.jpg" alt="The finished belt held by its buckle" style="object-position:50% 15%"><h3>Tanned, then stitched</h3><p>Vegetable-tanned with chestnut-wood tannin, like traditional leather. Cut, glued and stitched in small batches. Every batch will be flex- and rub-tested before sale.</p></article>
 <article class="step"><div class="t"><span>7 May · 20:00</span><span>05</span></div><img src="images/unbox.jpg" alt="The belt in its kraft box"><h3>It's yours</h3><p>Plastic-free kraft box, the bakery's name stamped inside your belt, and a QR card that takes you to the bakery. 2 to 4 baguettes, saved.</p></article>
 </div>
 </div>
@@ -328,10 +331,10 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 <form class="wl" id="wlForm" onsubmit="event.preventDefault();this.hidden=true;document.getElementById('wlDone').hidden=false;">
 <label class="vh" for="em">Email</label>
 <input id="em" type="email" required placeholder="your@email.fr">
-<button class="btn" type="submit">Hold my belt</button>
+<button class="btn" type="submit">Join the waitlist</button>
 </form>
-<div class="done" id="wlDone" hidden>Merci ✦ Your <span id="szDone">95 cm</span> belt is held at €95. See you on 7 May at 20:00.</div>
-<p class="fine">Opens in <strong id="days">158</strong> days, Friday 7 May 2027 at 20:00. Waitlist pre-orders at €95 and 24 h early access. 14-day returns, one free size exchange.</p>
+<div class="done" id="wlDone" hidden>Merci ✦ You're on the list (<span id="szDone">95 cm</span>). Pre-orders at €95 open on 26 April. No payment now. Drop 01 is Friday 7 May at 20:00.</div>
+<p class="fine"><span id="cdwrap" hidden>Opens in <strong id="days"></strong> days: </span>Friday 7 May 2027 at 20:00. Waitlist members pre-order at €95 (paid at order, no payment to join) and get 24 h early access. 14-day returns, one free size exchange.</p>
 </div>
 </article>
 <article class="card small">
@@ -343,6 +346,7 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 <div class="body"><div class="name"><h3>Le Porte-clés</h3><div class="price">Soon</div></div><p class="fine">A keyring in the same bread-grown material. A limited Too Good To Go edition is planned for World Food Day.</p></div>
 </article>
 </div>
+<p class="fine" style="margin-top:20px">Also coming in years 2–3: new colours and a card holder.</p>
 </div>
 </section>
 
@@ -350,7 +354,7 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 <div class="wrap grid">
 <div>
 <h2 class="disp">No sales.<br>No secrets.</h2>
-<p>Here's exactly where your €110 goes. Our material is new (about €270 per m², 0.11 m² per belt), so it's the biggest line. Costs alone need €82. €110 leaves us a 25% margin, and at the €95 waitlist price we still keep about €10.</p>
+<p>Here's exactly where your €110 goes. Our material is new (about €270 per m², 0.11 m² per belt), so it's the biggest line. Costs before VAT are €68.97, so we need about €83 incl. VAT just to break even. At €110, our €22.70 margin is 25% of the price before VAT (€91.67). At the €95 waitlist price we still keep about €10.</p>
 <p>That's €55 per look, against €118 for two average French belts.</p>
 </div>
 <div class="receipt" aria-label="Price breakdown receipt">
@@ -365,7 +369,7 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 <div class="r"><span>Shipping</span><span>7,59</span></div>
 <div class="r"><span>Payment fees</span><span>1,90</span></div>
 <div class="r"><span>TVA 20%</span><span>18,33</span></div>
-<div class="r"><span>Our margin (25%)</span><span>22,70</span></div>
+<div class="r"><span>Our margin (25% ex-VAT)</span><span>22,70</span></div>
 <hr>
 <div class="r tot"><span>TOTAL</span><span>110,00 €</span></div>
 <div class="r"><span>Bread saved</span><span>2-4 baguettes</span></div>
@@ -443,7 +447,7 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 </div>
 <div class="wrap" style="padding:0">
 <div class="grid">
-<div class="cell"><h3>We come at 20:00</h3><p>Free pickup by cargo bike at closing. Since 2024 you have to sort food waste anyway, so we take some of that job off your hands.</p></div>
+<div class="cell"><h3>We come at 20:00</h3><p>Free pickup at launch, by cargo bike at closing. Since 2024 you have to sort food waste anyway, so we take some of that job off your hands.</p></div>
 <div class="cell"><h3>Your name inside</h3><p>Every belt carries your bakery's name, and a QR card sits on your counter during each drop. Customers come looking for you.</p></div>
 <div class="cell"><h3>Kilos, on paper</h3><p>Every quarter, a certificate with the kilos of bread you saved. Ready for your CSR report, or your Instagram.</p></div>
 </div>
@@ -459,11 +463,11 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 <h2 class="disp">Questions we get a lot</h2>
 <div class="list">
 <details><summary>Is it really made from bread?<span aria-hidden="true">+</span></summary><p>Yes. Unsold bread is dried and crushed into crumbs. The fungus Rhizopus delemar feeds on them in water and builds natural fibres, and the biomass is tanned with chestnut-wood vegetable tannin. It grows in a couple of days. The process comes from University of Borås research, and it's still in research, so we say so openly.</p></details>
-<details><summary>How much bread goes into one belt?<span aria-hidden="true">+</span></summary><p>About 0.4 to 1 kg, which is 2 to 4 baguettes. A 200-belt drop needs roughly 90 to 210 kg of unsold bread. Figures are our estimates, based on University of Borås yields.</p></details>
+<details><summary>How much bread goes into one belt?<span aria-hidden="true">+</span></summary><p>About 0.4 to 1 kg, which is 2 to 4 baguettes. A 200-belt drop needs roughly 80 to 200 kg of unsold bread. Figures are our estimates, based on University of Borås yields.</p></details>
 <details><summary>Is it vegan? Is it plastic-free?<span aria-hidden="true">+</span></summary><p>It's animal-free: no leather, animal glue, wool or bone, and no PU "vegan leather". The material is designed to be plastic-free, with lab tests pending. We only make a claim once we can prove it, which is also what EU rules on green claims require.</p></details>
 <details><summary>Will it last?<span aria-hidden="true">+</span></summary><p>We don't know yet, and we won't pretend to. The durability of the material still has to be tested. We plan to run a flex test (ISO 5402) and a colour-rub test (ISO 11640) on every batch before selling it. The buckle is replaceable, so the belt can be repaired.</p></details>
-<details><summary>Why €110?<span aria-hidden="true">+</span></summary><p>It's two belts in one, so €55 per look, against €118 for two average French belts. French belts sit between €90 and €125. Costs alone need €82, so €110 leaves a 25% margin. Join the waitlist and it's €95.</p></details>
-<details><summary>Delivery and returns<span aria-hidden="true">+</span></summary><p>In Paris, by cargo bike with Les Cargonautes, a Paris cooperative. Elsewhere in France, by tracked Colissimo parcel in a kraft box. You have 14 days to change your mind, plus one free size exchange.</p></details>
+<details><summary>Why €110?<span aria-hidden="true">+</span></summary><p>It's two belts in one, so €55 per look, against €118 for two average French belts. French belts sit between €90 and €125. Costs are €68.97 before VAT, so we need about €83 incl. VAT to break even. At €110 our margin is €22.70, 25% of the price before VAT (€91.67). Join the waitlist and it's €95.</p></details>
+<details><summary>Delivery and returns<span aria-hidden="true">+</span></summary><p>In Paris, by cargo bike with Les Cargonautes, a Paris cooperative. Elsewhere in France, by tracked Colissimo parcel in a kraft box. Shipping is €7.59 (our estimate; the Paris cargo-bike rate is still to be confirmed). You have 14 days to change your mind, plus one free size exchange.</p></details>
 </div>
 </div>
 </section>
@@ -477,16 +481,18 @@ footer .legal{margin-top:56px;padding-top:20px;border-top:1px solid #3A302A;font
 <div><p style="margin:0;font-family:'Instrument Serif',serif;font-size:30px;line-height:1.15">The art of second chances.</p><p style="color:#A4968A;font-size:15px">Belts grown from the bread Paris didn't eat. Made in Paris.</p></div>
 <div><h4>Shop</h4><ul><li><a href="#shop">La Réversible</a></li><li><a href="#trace">Trace your belt</a></li><li><a href="#faq">Delivery &amp; returns</a></li></ul></div>
 <div><h4>Brand</h4><ul><li><a href="#story">Our story</a></li><li><a href="#bakeries">For bakeries</a></li><li><a href="#gaston">Gaston</a></li></ul></div>
-<div><h4>Follow</h4><ul><li><a href="#gaston">Instagram</a></li><li><a href="#gaston">TikTok</a></li><li><a href="#gaston">TikTok Shop</a></li></ul></div>
+<div><h4>Follow</h4><ul><li style="color:#A4968A">Instagram · coming soon</li><li style="color:#A4968A">TikTok · coming soon</li><li style="color:#A4968A">TikTok Shop · coming soon</li></ul></div>
 </div>
-<div class="legal"><span>© 2027 Pain Perdu Paris</span><span>Student DNVB project, 2026–2027. Material still in research; bakeries and creators are proposals, none confirmed.</span></div>
+<div class="legal"><span>© 2026–2027 Pain Perdu Paris</span><span>Student DNVB project, 2026–2027. Dates and prices are the project plan. Material still in research; bakeries and creators are proposals, none confirmed.</span></div>
 </div>
 </footer>
 
 <script>
 (function(){
-  var d=Math.max(0,Math.ceil((new Date('2027-05-07T20:00:00+02:00')-Date.now())/86400000));
+  var today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(new Date());
+  var d=Math.max(0,Math.round((Date.UTC(2027,4,7)-Date.parse(today+'T00:00:00Z'))/86400000));
   document.getElementById('days').textContent=d;
+  document.getElementById('cdwrap').hidden=false;
   document.querySelectorAll('#sizes .sz').forEach(function(b){
     b.addEventListener('click',function(){
       document.querySelectorAll('#sizes .sz').forEach(function(x){x.setAttribute('aria-pressed','false')});
